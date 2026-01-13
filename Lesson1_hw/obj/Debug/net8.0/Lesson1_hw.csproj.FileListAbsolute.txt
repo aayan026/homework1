@@ -1,0 +1,14 @@
+C:\Users\Acer\source\repos\Lesson1_hw\Lesson1_hw\obj\Debug\net8.0\Lesson1_hw.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Acer\source\repos\Lesson1_hw\Lesson1_hw\obj\Debug\net8.0\Lesson1_hw.AssemblyInfoInputs.cache
+C:\Users\Acer\source\repos\Lesson1_hw\Lesson1_hw\obj\Debug\net8.0\Lesson1_hw.AssemblyInfo.cs
+C:\Users\Acer\source\repos\Lesson1_hw\Lesson1_hw\obj\Debug\net8.0\Lesson1_hw.csproj.CoreCompileInputs.cache
+C:\Users\Acer\source\repos\Lesson1_hw\Lesson1_hw\bin\Debug\net8.0\Lesson1_hw.exe
+C:\Users\Acer\source\repos\Lesson1_hw\Lesson1_hw\bin\Debug\net8.0\Lesson1_hw.deps.json
+C:\Users\Acer\source\repos\Lesson1_hw\Lesson1_hw\bin\Debug\net8.0\Lesson1_hw.runtimeconfig.json
+C:\Users\Acer\source\repos\Lesson1_hw\Lesson1_hw\bin\Debug\net8.0\Lesson1_hw.dll
+C:\Users\Acer\source\repos\Lesson1_hw\Lesson1_hw\bin\Debug\net8.0\Lesson1_hw.pdb
+C:\Users\Acer\source\repos\Lesson1_hw\Lesson1_hw\obj\Debug\net8.0\Lesson1_hw.dll
+C:\Users\Acer\source\repos\Lesson1_hw\Lesson1_hw\obj\Debug\net8.0\refint\Lesson1_hw.dll
+C:\Users\Acer\source\repos\Lesson1_hw\Lesson1_hw\obj\Debug\net8.0\Lesson1_hw.pdb
+C:\Users\Acer\source\repos\Lesson1_hw\Lesson1_hw\obj\Debug\net8.0\Lesson1_hw.genruntimeconfig.cache
+C:\Users\Acer\source\repos\Lesson1_hw\Lesson1_hw\obj\Debug\net8.0\ref\Lesson1_hw.dll
